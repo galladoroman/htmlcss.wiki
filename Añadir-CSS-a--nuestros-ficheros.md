@@ -1,5 +1,5 @@
 Añadir Css a nuestros ficheros
-
+```css
 **1ª forma**
 No debe usarse
 <!DOCTYPE html>
@@ -39,3 +39,4 @@ Uso correcto para incrustar CSS
        Hola Mundo
     </body>
 </html>
+```
