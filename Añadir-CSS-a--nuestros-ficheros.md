@@ -1,6 +1,7 @@
 Añadir Css a nuestros ficheros
-```css
+
 **1ª forma**
+```html
 No debe usarse
 <!DOCTYPE html>
 <html>
@@ -11,10 +12,11 @@ No debe usarse
       Hola Mundo
     </body>
 </html>
-
+```
 **2ª forma**
 
 Se usa en raras ocasiones, cuando nuestra web consta de una sola página
+```html
 <!DOCTYPE html>
 <html>
     <head>
@@ -24,11 +26,11 @@ Se usa en raras ocasiones, cuando nuestra web consta de una sola página
     <body>    
      Hola Mundo
     </body>
-
+```
 **3ª forma**
 
 Uso correcto para incrustar CSS
-
+```html
 <!DOCTYPE html>
 <html>
     <head>
