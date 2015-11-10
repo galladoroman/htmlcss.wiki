@@ -26,6 +26,7 @@ Se usa en raras ocasiones, cuando nuestra web consta de una sola página
     <body>    
      Hola Mundo
     </body>
+</html>
 ```
 **3ª forma**
 
