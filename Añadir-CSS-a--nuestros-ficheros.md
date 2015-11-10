@@ -1,8 +1,9 @@
 Añadir Css a nuestros ficheros
 
 **1ª forma**
-```html
 No debe usarse
+```html
+
 <!DOCTYPE html>
 <html>
     <head>
