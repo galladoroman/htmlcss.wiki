@@ -5,8 +5,9 @@
 b de bold=negrita.
 
 Indica que el texto debe ser representado con un tipo de letra más grueso, esto es, en negrita.
-
-Sus etiquetas son: "<b> y </b>" (Ambas obligatorias).
+```` html
+Sus etiquetas son: <b> y </b> (Ambas obligatorias).
+```
 
 **cite**
 
