@@ -5,4 +5,5 @@
 1. [Selector de identidad](https://github.com/galladoroman/htmlcss/wiki/Selector-de-Identidad)  
 1. [Selectores dependientes](https://github.com/galladoroman/htmlcss/wiki/Selectores-descendentes)  
 1. [Saltos de linea y párrafos](https://github.com/galladoroman/htmlcss/wiki/Saltos-de-linea,-espacios-en-blanco-y-p%C3%A1rrafos)  
-1. [Marcas de inicio y final](https://github.com/galladoroman/htmlcss/wiki/Marcas-de-inicio-y-final)
+1. [Marcas de inicio y final](https://github.com/galladoroman/htmlcss/wiki/Marcas-de-inicio-y-final) 
+1. [Marcas de aspecto](https://github.com/galladoroman/htmlcss/wiki/Marcas-de-aspecto)
