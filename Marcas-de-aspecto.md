@@ -80,6 +80,7 @@ Aplica al texto marcado un tamaño de fuente más pequeño.
 Sus etiquetas son: <small> y </small> (Ambas obligatorias)
 ```
 **sub**
+
 Crea un subíndice posicionando el texto marcado por debajo de la linea.
 ```html
 Sus etiquetas son: <sub> y </sub> (ambas obligatorias)
@@ -91,9 +92,18 @@ Sus etiquetas son: <sub> y </sub> (ambas obligatorias)
  H<sub>2</sub>O 
 </p>
 
+**sup**
 
-sup
-
+Crea un subíndice posicionando el texto marcado por debajo de la linea.
+```html
+Sus etiquetas son: <sub> y </sub> (ambas obligatorias)
+<p>
+ H<sub>2</sub>O 
+</p>
+```
+<p>
+ H<sub>2</sub>O 
+</p>
 time
 
 var
