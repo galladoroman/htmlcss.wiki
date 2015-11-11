@@ -2,30 +2,51 @@
 
 **b**
 
-Información preliminar
+b de bold=negrita.
 
-La especificación HTML5 redefine los elementos b e i para que tengan cierta función semántica, en lugar de ser puramente de presentación. No obstante, el simple hecho de que los nombres de las etiquetas sean "b" de "bold" (negrita) e "i" de "italic" (cursiva) significa que las personas probablemente las seguirán utilizando como una solución rápida de presentación.
+Indica que el texto debe ser representado con un tipo de letra más grueso, esto es, en negrita.
+
+Sus etiquetas son: <b> y </b> (Ambas obligatorias).
 
 **cite**
 
-Otro elemento que ha cambiado su naturaleza para volverse más específico es <cite>. Ahora las etiquetas <cite> encierran
-el título de un trabajo, como un libro, una película, una canción, etc…
+Otro elemento que ha cambiado su naturaleza para volverse más específico es <cite>. Ahora las etiquetas <cite> encierran el título de un trabajo, como un libro, una película, una canción, etc…
 
 <span>Amo la película <cite>Tentaciones</cite></span>
 
 **code**
 
-Representa un código de  ordenador .
+Es el apropiado para marcar el código de un programa.
 
-del
+Sus etiquetas son: <code> y </code> (ambas obligatorias)
 
-dfn
+**del**
 
-em
+Define una remoción ( eliminación) del documento.
 
-i
+**dfn**
 
-ins
+Sirve para marcar el término que se quiere definir.
+
+Sus etiquetas son: <dfn> y </dfn> (ambas obligatorias)
+
+**em**
+
+El elemento HTML:Elemento:em es el apropiado para marcar con énfasis las partes importantes de un texto.
+
+Sus etiquetas son: <em> y </em> (ambas obligatorias)
+
+**i**
+
+Muestra el texto marcado con un estilo en cursiva o italica.
+
+Sus etiquetas son: <i> y </i> (Ambas obligatorias)
+
+**ins**
+
+El elemento ins (insertado) marca las partes de un texto que han sido añadidos al documento.
+
+Sus etiquetas son: <ins> y </ins> (ambas obligatorias).
 
 kbd
 
