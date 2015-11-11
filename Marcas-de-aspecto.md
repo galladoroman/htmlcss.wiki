@@ -67,9 +67,9 @@ Puede ser de ayuda el hecho de considerar a los elementos b o i como esencialmen
 
 Otro elemento que ha cambiado su naturaleza para volverse más específico es <cite>. Ahora las etiquetas <cite> encierran
 el título de un trabajo, como un libro, una película, una canción, etc…
-```html
+
 <span>Amo la película <cite>Tentaciones</cite></span>
-```
+
 code
 
 del
