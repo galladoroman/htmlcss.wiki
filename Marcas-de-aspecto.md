@@ -1,6 +1,6 @@
 **Marcas de aspecto**
 ```html
-#  **b**
+b
 Información preliminar
 
 La especificación HTML5 redefine los elementos b e i para que tengan cierta función semántica, en lugar de ser puramente de presentación. No obstante, el simple hecho de que los nombres de las etiquetas sean "b" de "bold" (negrita) e "i" de "italic" (cursiva) significa que las personas probablemente las seguirán utilizando como una solución rápida de presentación.
