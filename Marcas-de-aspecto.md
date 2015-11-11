@@ -62,7 +62,11 @@ Una redacción similar aparece en la descripción del elemento b.
 En la especificación HTML5 4.6 Semántica a nivel del texto se mencionan otros elementos que se pueden utilizar para describir el texto en línea de manera semántica, por ejemplo, dfn, cite, var, samp, kbd, etc.
 Puede ser de ayuda el hecho de considerar a los elementos b o i como esencialmente un elemento span con un estilo de recurso alternativo automático. Al igual que un elemento span, estos elementos suelen beneficiarse de los nombres de clase para que puedan ser útiles.
 ```
-cite
+**cite**
+
+Otro elemento que ha cambiado su naturaleza para volverse más específico es <cite>. Ahora las etiquetas <cite> encierran
+el título de un trabajo, como un libro, una película, una canción, etc…
+<span>Amo la película <cite>Tentaciones</cite></span>
 
 code
 
