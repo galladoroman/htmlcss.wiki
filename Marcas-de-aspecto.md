@@ -1,6 +1,6 @@
 **Marcas de aspecto**
 ```html
- **b**
+#  **b**
 Información preliminar
 
 La especificación HTML5 redefine los elementos b e i para que tengan cierta función semántica, en lugar de ser puramente de presentación. No obstante, el simple hecho de que los nombres de las etiquetas sean "b" de "bold" (negrita) e "i" de "italic" (cursiva) significa que las personas probablemente las seguirán utilizando como una solución rápida de presentación.
@@ -61,7 +61,7 @@ Una redacción similar aparece en la descripción del elemento b.
 
 En la especificación HTML5 4.6 Semántica a nivel del texto se mencionan otros elementos que se pueden utilizar para describir el texto en línea de manera semántica, por ejemplo, dfn, cite, var, samp, kbd, etc.
 Puede ser de ayuda el hecho de considerar a los elementos b o i como esencialmente un elemento span con un estilo de recurso alternativo automático. Al igual que un elemento span, estos elementos suelen beneficiarse de los nombres de clase para que puedan ser útiles.
-
+```
 cite
 
 code
