@@ -49,10 +49,18 @@ El elemento ins (insertado) marca las partes de un texto que han sido añadidos 
 ```html
 Sus etiquetas son: <ins> y </ins> (ambas obligatorias).
 ```
-kbd
+**kbd**
 
-mark
+Marca el texto que debe introducir el usuario.
+```html
+Sus etiquetas son: <kbd> y </kbd> (ambas obligatorias)
+```
+**mark**
 
+El Elemento HTML Mark <mark> representa un texto resaltado, es decir, una ejecución de texto marcado para referencia, debido a su relevancia en un contexto particular. Por ejemplo, se puede utilizar en una página que muestra los resultados de búsqueda para resaltar cada uno de estos por palabra.
+```html
+Sus etiquetas son: <mark> y </mark> (ambas obligatorias).
+```
 q
 
 samp
