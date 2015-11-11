@@ -61,8 +61,12 @@ El Elemento HTML Mark <mark> representa un texto resaltado, es decir, una ejecuc
 ```html
 Sus etiquetas son: <mark> y </mark> (ambas obligatorias).
 ```
-q
+**q**
 
+El elemento q (cita) crea citas en linea, marca las citas a otros autores o documentos.
+```html
+Sus etiquetas son: <q> y </q> (ambas obligatorias).
+```
 samp
 
 small
