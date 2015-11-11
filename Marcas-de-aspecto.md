@@ -67,11 +67,30 @@ El elemento q (cita) crea citas en linea, marca las citas a otros autores o docu
 ```html
 Sus etiquetas son: <q> y </q> (ambas obligatorias).
 ```
-samp
+**samp**
 
-small
+Señala lo que es una salida de un programa.
+```html
+Sus etiquetas son: <samp> y </samp> (ambas obligatorias)
+```
+**small**
 
-sub
+Aplica al texto marcado un tamaño de fuente más pequeño.
+```html
+Sus etiquetas son: <small> y </small> (Ambas obligatorias)
+```
+**sub**
+Crea un subíndice posicionando el texto marcado por debajo de la linea.
+```html
+Sus etiquetas son: <sub> y </sub> (ambas obligatorias)
+<p>
+ H<sub>2</sub>O 
+</p>
+```
+<p>
+ H<sub>2</sub>O 
+</p>
+
 
 sup
 
