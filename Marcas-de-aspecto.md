@@ -36,7 +36,16 @@ Otro elemento que ha cambiado su naturaleza para volverse más específico es <c
 Es el apropiado para marcar el código de un programa.
 ```html
 Sus etiquetas son: <code> y </code> (ambas obligatorias)
+
+<code>
+ #include main() { for(;;) { printf ("Hello World!\n"); } } 
+</code>
 ```
+<code>
+ #include main() { for(;;) { printf ("Hello World!\n"); } } 
+</code>
+
+
 **del**
 
 Define una remoción ( eliminación) del documento.
