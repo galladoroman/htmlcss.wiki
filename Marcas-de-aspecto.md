@@ -16,7 +16,7 @@ Sus etiquetas son: <b> negrita </b> (Ambas obligatorias).
 </p>
 ```
 <p>
-       Texto normal y... <b>Texto en negrita</b>
+   Ejemplo:    Texto normal y... <b>Texto en negrita</b>
 </p>
 
 
