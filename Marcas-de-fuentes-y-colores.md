@@ -3,6 +3,8 @@ Las 5 fuentes más utilizadas en diseño web
 
 1. Open Sans
 
+ <font-family:"open sans"><p> mi pueblo</p></font>
+
 La fuente más utilizada por su simplicidad y legibilidad para cualquier texto, ya sean grandes bloques o titulares. Es la fuente ‘Arial’ del diseño web, con una extensa familia para combinar entre sí y poder destacar y contrastar aquello que más nos interese, por lo que se vuelve una de las fuentes más versátiles de google fonts.
 
  
