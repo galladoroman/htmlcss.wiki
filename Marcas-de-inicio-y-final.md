@@ -1,16 +1,15 @@
 **Marcas de inicio y final. Secciones**
 ```html
-<header>
+<header>  Cabecera
 
-<nav>
+<nav>     Barra de navegación
 
-<article>
+<article> Poner contenido 
 
-<section>
+<section> representa una sección genérica de un documento, es decir, sirve para agrupar contenidos que comparten un mismo tema; típicamente, estos llevan un título de sección.
+<aside> A un lado de la página
 
-<aside>
+<footer> Pié de página
 
-<footer>
-
-<address>
+<address> Información de contacto
 ```
