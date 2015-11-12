@@ -140,7 +140,44 @@ Sus etiquetas son: <i> y </i> (Ambas obligatorias)
 El elemento ins (insertado) marca las partes de un texto que han sido añadidos al documento.
 ```html
 Sus etiquetas son: <ins> y </ins> (ambas obligatorias).
+
+Ejemplo de ins en linea:
+
+   <p>
+       El agua es insipida, <ins>inodora e incolora.</ins>
+   </p>
+
+ Ejemplo de ins en bloque:
+
+   <p>
+       El agua es insipida.
+   </p>
+
+ <ins> 
+   <p>
+       y además inodora e incolora.
+   </p>
+ </ins>
 ```
+
+Ejemplo de ins en linea:
+
+   <p>
+       El agua es insipida, <ins>inodora e incolora.</ins>
+   </p>
+
+ Ejemplo de ins en bloque:
+
+   <p>
+       El agua es insipida.
+   </p>
+
+ <ins> 
+   <p>
+       y además inodora e incolora.
+   </p>
+ </ins>
+
 **kbd**
 
 Marca el texto que debe introducir el usuario.
