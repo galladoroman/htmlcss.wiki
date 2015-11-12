@@ -31,7 +31,7 @@ Una de las fuentes más utilizadas en diseño web, sobretodo para el uso de gran
 
 6. Helvética
 
-<b font-family:"calibri"> mi pueblo </b>
+ font-family:"helvetica"> mi pueblo
 
 7. Arial
 
