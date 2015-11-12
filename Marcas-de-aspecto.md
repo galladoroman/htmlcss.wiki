@@ -50,6 +50,43 @@ Sus etiquetas son: <code> y </code> (ambas obligatorias)
 
 Define una remoción ( eliminación) del documento.
 
+```html
+Ejemplo de ins en linea:
+
+   <p>
+       El agua es insípida <del>y húmeda.</del> <ins>inodora e incolora.</ins>
+   </p>
+
+ Ejemplo de ins en bloque:
+
+   <p>
+       El agua es insípida.
+   </p>
+
+ <del> 
+   <p>
+       y húmeda.
+   </p>
+ </del>
+```
+Ejemplo de ins en linea:
+
+   <p>
+       El agua es insípida <del>y húmeda.</del> <ins>inodora e incolora.</ins>
+   </p>
+
+ Ejemplo de ins en bloque:
+
+   <p>
+       El agua es insípida.
+   </p>
+
+ <del> 
+   <p>
+       y húmeda.
+   </p>
+ </del>
+
 **dfn**
 
 Sirve para marcar el término que se quiere definir.
