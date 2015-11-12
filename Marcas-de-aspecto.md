@@ -25,7 +25,12 @@ Sus etiquetas son: <b> negrita </b> (Ambas obligatorias).
 Otro elemento que ha cambiado su naturaleza para volverse más específico es <cite>. Ahora las etiquetas <cite> encierran el título de un trabajo, como un libro, una película, una canción, etc…
 ```html
 <span>Amo la película <cite>Tentaciones</cite></span>
+
+<p> <cite>Galileo</cite> dijo: "... y sin embargo, se mueve." </p>
 ```
+
+<p> <cite>Galileo</cite> dijo: "... y sin embargo, se mueve." </p>
+
 **code**
 
 Es el apropiado para marcar el código de un programa.
