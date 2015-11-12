@@ -92,7 +92,16 @@ Ejemplo de ins en linea:
 Sirve para marcar el término que se quiere definir.
 ```html
 Sus etiquetas son: <dfn> y </dfn> (ambas obligatorias)
+
+<p>
+     El <dfn>HTML</dfn> es un lenguaje de marcado para hipertextos.
+</p>
 ```
+
+<p>
+     El <dfn>HTML</dfn> es un lenguaje de marcado para hipertextos.
+</p>
+
 **em**
 
 El elemento HTML:Elemento:em es el apropiado para marcar con énfasis las partes importantes de un texto.
