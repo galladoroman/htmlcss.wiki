@@ -137,8 +137,8 @@ Sus etiquetas son: <i> y </i> (Ambas obligatorias)
 
 **ins**
 
-El elemento ins (insertado) marca las partes de un texto que han sido añadidos al documento.
 ```html
+El elemento ins (insertado) marca las partes de un texto que han sido añadidos al documento.
 Sus etiquetas son: <ins> y </ins> (ambas obligatorias).
 
 Ejemplo de ins en linea:
