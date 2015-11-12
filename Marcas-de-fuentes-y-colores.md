@@ -35,6 +35,12 @@ Una de las fuentes más utilizadas en diseño web, sobretodo para el uso de gran
 
 7. Arial
 
+ <font-family:"arial"><p> mi pueblo</p></font>
+
 8. Georgia
 
+ <font-family:"georgia"><p> mi pueblo</p></font>
+
 9. Gotham
+
+ <font-family:"gotham"><p> mi pueblo</p></font>
