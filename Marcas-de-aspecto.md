@@ -121,9 +121,21 @@ Sus etiquetas son: <em> y </em> (ambas obligatorias)
 
 Muestra el texto marcado con un estilo en cursiva o italica.
 
+
+
 ```html
+
 Sus etiquetas son: <i> y </i> (Ambas obligatorias)
+
+<p>
+       Texto normal y... <i>Texto 'inclinado'</i>
+  </p>
 ```
+
+<p>
+       Texto normal y... <i>Texto 'inclinado'</i>
+  </p>
+
 **ins**
 
 El elemento ins (insertado) marca las partes de un texto que han sido añadidos al documento.
