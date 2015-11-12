@@ -117,29 +117,18 @@ Sus etiquetas son: <em> y </em> (ambas obligatorias)
      <em>El dinero</em> es importante pero <strong>la salud</strong> lo es más.
  </p>
 
-**i**
 
-El elemento HTML:Elemento:em es el apropiado para marcar con énfasis las partes importantes de un texto.
-```html
-Sus etiquetas son: <em> y </em> (ambas obligatorias)
-
-<p>
-     <em>El dinero</em> es importante pero <strong>la salud</strong> lo es más.
- </p>
-```
-
-<p>
-     <em>El dinero</em> es importante pero <strong>la salud</strong> lo es más.
- </p>
 **i**
 
 Muestra el texto marcado con un estilo en cursiva o italica.
+
 ```html
 Sus etiquetas son: <i> y </i> (Ambas obligatorias)
 
 <p>
        Texto normal y... <i>Texto 'inclinado'</i>
   </p>
+
 ```
 
 <p>
