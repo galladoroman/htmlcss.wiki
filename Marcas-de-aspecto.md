@@ -121,8 +121,6 @@ Sus etiquetas son: <em> y </em> (ambas obligatorias)
 
 Muestra el texto marcado con un estilo en cursiva o italica.
 
-
-
 ```html
 
 Sus etiquetas son: <i> y </i> (Ambas obligatorias)
