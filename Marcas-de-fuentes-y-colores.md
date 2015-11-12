@@ -41,7 +41,7 @@ Una de las fuentes más utilizadas en diseño web, sobretodo para el uso de gran
 
 8. Georgia
 
- <font-family:"georgia"><p> mi pueblo</p></font>
+ <font-family:georgia><p> mi pueblo</p></font>
 
 9. Gotham
 
