@@ -29,4 +29,12 @@ La familia Ubuntu nos permite tener una fuente muy legible y decorativa en texto
 
 Una de las fuentes más utilizadas en diseño web, sobretodo para el uso de grandes titulares. Resulta muy visual si se combina en colores claros con un fondo oscuro. Quizás no está tan extendida para bloques de texto de gran longitud.
 
- 
+6. Helvética
+
+<p font-face= "calibri"> mi pueblo </p>
+
+7. Arial
+
+8. Georgia
+
+9. Gotham
