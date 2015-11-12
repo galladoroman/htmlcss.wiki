@@ -107,7 +107,16 @@ Sus etiquetas son: <dfn> y </dfn> (ambas obligatorias)
 El elemento HTML:Elemento:em es el apropiado para marcar con énfasis las partes importantes de un texto.
 ```html
 Sus etiquetas son: <em> y </em> (ambas obligatorias)
+
+<p>
+     <em>El dinero</em> es importante pero <strong>la salud</strong> lo es más.
+ </p>
 ```
+
+<p>
+     <em>El dinero</em> es importante pero <strong>la salud</strong> lo es más.
+ </p>
+
 **i**
 
 Muestra el texto marcado con un estilo en cursiva o italica.
