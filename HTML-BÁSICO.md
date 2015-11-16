@@ -64,3 +64,13 @@ Ejemplo:
 <a href="www.google.es"> Google </a>
 
 ```
+
+# Imágenes
+
+La etiqueta se abre y se cierra al instante. "Alt" es para invidentes. Width y height son el ancho y el alto de la foto.
+
+```html
+
+<img src="http://ruta de imagen" alt= " " width="" height=""/>
+
+```
