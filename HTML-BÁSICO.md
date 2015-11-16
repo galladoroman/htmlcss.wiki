@@ -74,3 +74,15 @@ La etiqueta se abre y se cierra al instante. "Alt" es para invidentes. Width y h
 <img src="http://ruta de imagen" alt= " " width="" height=""/>
 
 ```
+
+# Tablas
+
+```html
+<table>
+     <tr>
+          <td>..........</td>
+          <td>..........</td>
+          <td>..........</td>
+     </tr>
+</table>
+```
