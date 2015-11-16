@@ -53,3 +53,14 @@ Hay dos tipos de listas ol y ul. Las ol son listas ordenadas ( y coloca números
     <li>  segundo    </li>
 </ul>
 ```
+
+# Enlaces
+
+La etiqueta es "a" que lleva un atributo "href" que apunta a la página que queremos mostrar.
+
+Ejemplo:
+
+```html
+<a href="www.google.es"> Google </a>
+
+```
