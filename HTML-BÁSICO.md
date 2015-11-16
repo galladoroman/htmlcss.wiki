@@ -86,3 +86,19 @@ La etiqueta se abre y se cierra al instante. "Alt" es para invidentes. Width y h
      </tr>
 </table>
 ```
+
+# Formularios
+
+```html
+<form>
+     	Nombre<input type="text">
+        Apellido<input type="text">
+        Contraseña<input type="password">
+</form>
+```
+
+
+
+
+
+</form>
