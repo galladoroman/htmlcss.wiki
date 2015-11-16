@@ -37,3 +37,8 @@ How exciting
 </html>
 ```
 [volver](https://github.com/galladoroman/htmlcss/wiki/HTML-B%C3%81SICO#inicio)  
+
+
+**Listas**
+
+Hay dos tipos de listas ol y ul. Las ol son listas ordenadas ( y coloca números) y la ul desordenadas ( y coloca puntos).
