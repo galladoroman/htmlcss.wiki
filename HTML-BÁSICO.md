@@ -1,7 +1,10 @@
-Inicio
-títulos
-párrafos
-Títulos
+#Inicio
+* [títulos](https://github.com/manviny/ifcd0110/wiki/HTML-b%C3%A1sico#t%C3%ADtulos)
+* [párrafos](https://github.com/manviny/ifcd0110/wiki/HTML-b%C3%A1sico#p%C3%A1rrafos)  
+
+#Títulos
+
+```html
 <!DOCTYPE html>
 <html>
 <head>
@@ -11,9 +14,12 @@ Títulos
     This is my first web page
 </body>
 </html>
-volver
+```
+[volver](https://github.com/manviny/ifcd0110/wiki/HTML-b%C3%A1sico#inicio)  
 
-Párrafos
+
+#Párrafos
+```html
 <!DOCTYPE html>
 <html>
 <head>
@@ -29,4 +35,5 @@ Párrafos
 How exciting
 </body>
 </html>
-volver
+```
+[volver](https://github.com/manviny/ifcd0110/wiki/HTML-b%C3%A1sico#inicio)  
