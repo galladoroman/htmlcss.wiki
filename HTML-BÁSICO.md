@@ -1,5 +1,5 @@
 #Inicio
-* [títulos]https://github.com/galladoroman/htmlcss/wiki/HTML-B%C3%81SICO
+* [títulos] (https://github.com/galladoroman/htmlcss/wiki/HTML-B%C3%81SICO)
 * [párrafos](https://github.com/manviny/ifcd0110/wiki/HTML-b%C3%A1sico#p%C3%A1rrafos)  
 
 #Títulos
