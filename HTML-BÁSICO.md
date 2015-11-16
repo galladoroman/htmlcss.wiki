@@ -45,11 +45,11 @@ Hay dos tipos de listas ol y ul. Las ol son listas ordenadas ( y coloca números
 ```html
 <ol>
     <li>  primero    </li>
-    <li>  primero    </li>
+    <li>  segundo    </li>
 </ol>
 
 <ul>
     <li>  primero    </li>
-    <li>  primero    </li>
+    <li>  segundo    </li>
 </ul>
 ```
