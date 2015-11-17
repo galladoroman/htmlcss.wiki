@@ -13,6 +13,7 @@ Estructura básica HTML
 </html>
 ```
 <b>…</b> Poner texto en negrita Puede ser sustituido por CSS.
+
 <strong>…</strong> Poner texto en negrita Puede ser sustituido por CSS.
 <i>…</i> Poner texto en cursiva Puede ser sustituido por CSS.
 <em>…</em> Poner texto en cursiva Puede ser sustituido por CSS.
