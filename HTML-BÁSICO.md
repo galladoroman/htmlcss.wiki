@@ -88,7 +88,7 @@ La etiqueta se abre y se cierra al instante. "Alt" es para invidentes. Width y h
 ```
 
 # Formularios
-A las etiquetas del formulario le tenemos que poner un nombre(name)
+A las etiquetas del formulario le tenemos que poner un nombre(name). Con value añadimos texto a la caja. Con placeholder también(un poco diferente).
 ```html
 	<form>
 		Nombre<input type="text" name="nombre" placeholder="Juan">
