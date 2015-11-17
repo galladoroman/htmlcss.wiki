@@ -97,7 +97,13 @@ La etiqueta se abre y se cierra al instante. "Alt" es para invidentes. Width y h
 	Recibir noticias<input type="checkbox" checked>
         Recibir (radio)<input type="radio">
         Escribir texto <textarea name="" id="" cols="30" rows="10"></textarea>
-	<input type="submit" value="Enviar">
+	       
+        <select>
+		<option>opción 1</option>
+		<option>opción 2</option>
+		<option>opción 3</option>
+	</select>
+       <input type="submit" value="Enviar">
 </form>
 ```
 
