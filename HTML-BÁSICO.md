@@ -88,27 +88,25 @@ La etiqueta se abre y se cierra al instante. "Alt" es para invidentes. Width y h
 ```
 
 # Formularios
-
+A las etiquetas del formulario le tenemos que poner un nombre(name)
 ```html
-<form>
-     	Nombre<input type="text">
-        Apellido<input type="text">
-        Contraseña<input type="password">
-	Recibir noticias<input type="checkbox" checked>
-        Recibir (radio)<input type="radio">
-        Escribir texto <textarea name="" id="" cols="30" rows="10"></textarea>
-	       
-        <select>
-		<option>opción 1</option>
-		<option>opción 2</option>
-		<option>opción 3</option>
-	</select>
-       <input type="submit" value="Enviar">
-</form>
+	<form>
+		Nombre<input type="text" name="nombre" placeholder="Juan">
+		Apellidos<input type="text" value="Gallardo">
+		Contraseña<input type="password">
+		Recibir noticias<input type="checkbox" checked>
+	
+		Escribir texto <textarea name="" id="" cols="30" rows="10"></textarea>
+		<select>
+			<option name="color_zapato">rojo</option>
+			<option name="color_zapato">verde</option>
+			<option name="color_zapato">azul</option>
+		</select><br>
+		
+	  <input name="color_coche" type="radio"> Rojo<br>
+	  <input type="radio" name="color_coche">Verde<br>
+	  <input type="radio" name="color_coche">Azul<br>
+     
+      <input type="submit" value="Enviar">
+	</form>
 ```
-
-
-
-
-
-</form>
