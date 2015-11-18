@@ -4,7 +4,7 @@ Para formar un CSS necesitamos un selector, una propiedad y un valor.
 ```css
 p { color:blue; }
 
-**Border **
+Border 
 
 border-style: none;
 border-width: 1px;
