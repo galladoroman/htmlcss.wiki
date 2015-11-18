@@ -22,4 +22,5 @@ padding: 10px;
 
 padding: 10px 20px 10px 0px; Arriba-derecha-izquierda-abajo.
 
+padding: 10px 30px 20px; 10(arriba),  30(derecha-izquierda), 20(Abajo)
 ```
