@@ -17,4 +17,9 @@ border-top-style: se puede cambiar el estilo de la parte superior del borde.
 # Padding
 
 El padding aumenta el tamaño entre la imagen y su caja contenedora.
+
+padding: 10px;
+
+padding: 10px 20px 10px 0px; Arriba-derecha-izquierda-abajo.
+
 ```
