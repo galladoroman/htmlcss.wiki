@@ -30,17 +30,35 @@
 		
 		function calcula(){
 		//Busca el elemento por la identidad "document.getElementById" y me das el valor que tiene "value"
-			var precio= document.getElementById('precio').value;
+			var precio= parseFloat(document.getElementById('precio').value);
 			var producto = document.getElementById('producto').value;
 			var lunes = document.getElementById('lunes').checked;
-			
+			var martes = document.getElementById('martes').checked;
+			var miercoles = document.getElementById('miercoles').checked;
+			var jueves = document.getElementById('jueves').checked;
+			var viernes = document.getElementById('viernes').checked;
+			var sabado = document.getElementById('sabado').checked;
+			var domingo = document.getElementById('domingo').checked;
 			alert(" El precio es:  " +precio);
 			alert("El producto es:  " + producto);
-			alert("El lunes es:  " + lunes);
-			}
+			
+			var total=0;
+			
+			
+			
+			if(lunes) {total=total+precio;}
+			if(martes) {total=total+precio;}
+			if(miercoles) {total=total+precio;}
+			if(jueves) {total=total+precio;}
+			if(viernes) {total=total+precio;}
+			if(sabado) {total=total+precio;}
+			if(domingo) {total=total+precio;}
+			
+			alert("Esta semana te has gastado: " +total);
+		}	
 		
-		
-		
+			
+				
 	</script>
 	
 </head>
@@ -55,12 +73,12 @@
 		<!-- Generamos los checkbox. Los checkbox no son excluyentes, es decir, se puede hacer click en varios de ellos-->
 		
 		L<input type="checkbox" id="lunes">
-		M<input type="checkbox">
-		X<input type="checkbox">
-		J<input type="checkbox">
-		V<input type="checkbox">
-		S<input type="checkbox">
-		D<input type="checkbox">
+		M<input type="checkbox" id="martes">
+		X<input type="checkbox" id="miercoles">
+		J<input type="checkbox" id="jueves">
+		V<input type="checkbox" id="viernes">
+		S<input type="checkbox" id="sabado">
+		D<input type="checkbox" id="domingo">
 		
 			<br><br>
 		
