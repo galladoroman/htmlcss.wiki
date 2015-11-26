@@ -1,4 +1,4 @@
-# Formulario con email y calendario
+# Formulario con email y calendario y barra de desplazamiento
 
 ```html
 <!doctype html>
@@ -37,6 +37,10 @@
 		<tr>
 			<td>Fecha</td>
 			<td><input type="date" value="2016-02-15"></td>
+		</tr>
+		<tr>
+			<td>Encuesta</td>
+			<td><input type="range" max="10" min="1" value="5"></td>
 		</tr>
 	</table>
 	
